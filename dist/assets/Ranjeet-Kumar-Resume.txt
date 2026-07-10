@@ -1,0 +1,34 @@
+Ranjeet Kumar
+Computer Science Engineering Student | Cybersecurity Enthusiast | Web Developer
+
+Education
+Bachelor of Technology (B.Tech) in Computer Science Engineering
+GLA University, Mathura
+Expected Graduation: 2027
+
+Focus Areas
+Cybersecurity, Ethical Hacking, Web Security, Cloud Computing, Web Development,
+Secure Software Development, Linux, Kali Linux, OWASP Top 10, IAM, CTF.
+
+Projects
+SkillVigo - Full-stack skill development platform using React.js, Node.js,
+Express.js, and MongoDB.
+
+Tech Savy - Modern technology resources web application with responsive UI,
+interactive design, and dynamic content management.
+
+Dockerized SQL Training - Docker-based SQL Injection practice environment for
+safe and isolated security testing.
+
+Cybersecurity Lab - Penetration testing exercises, vulnerability assessments,
+and CTF write-ups.
+
+Certifications
+Tata Cybersecurity Analyst Virtual Experience (Forage)
+Cisco Introduction to Cybersecurity
+Cisco Networking Basics
+Cisco Cyber Threat Management
+Cisco Junior Cybersecurity Analyst
+Cisco Endpoint Security
+Cisco Ethical Hacker
+TryHackMe Learning Paths
